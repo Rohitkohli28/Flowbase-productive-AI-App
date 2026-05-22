@@ -1,6 +1,10 @@
 import React from 'react';
 
-export default function Home() {
+import { syncCurrentUser } from '@/lib/users';
+
+export default async function Home() {
+  await syncCurrentUser();
+
   return (
     <main style={styles.container}>
       <div style={styles.hero}>
